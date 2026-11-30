@@ -31,7 +31,7 @@ Side projects aren't featured on the homepage at all — no section, no hero til
 | 91 | Rt | Red Thread Careers | Service | radium |
 | 92 | Mr | MRT Announcements | Side project | not on homepage |
 | 93 | Ps | Poke & See | Side project | not on homepage |
-| 94 | Bq | BollyQuiz | Side project | not on homepage |
+| 94 | Bq | BollyQuiz | Product (new) | dial |
 | 95 | Ag | Again & Again | Product (new) | dial |
 
 Rules: a project keeps its number forever, retired or not. A new project takes the next free number. Symbols are two letters from the name, first capitalised. Category decides the tile colour, never mood: products are `dial`, the service is `radium`. Side projects don't get a homepage tile or section.
